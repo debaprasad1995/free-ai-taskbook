@@ -1684,5 +1684,24 @@
       "automation",
       "Supabase Auth"
     ]
+  },
+  {
+    "slug": "health-vietnam-mcp",
+    "name": "Health Vietnam MCP",
+    "category": "chat-research",
+    "summary": "Free zero-auth Remote MCP and 60 browser-private clinical reference calculators.",
+    "description": "Connect AI assistants to Health Vietnam's read-only Remote MCP server (12 tools, 60/60 calculators) alongside 52 evidence-based specialty quizzes, 134,700+ Vietnam medical facilities, and 5 installable SKILL.md packs. Educational reference only; Zero-PHI.",
+    "access": "free",
+    "url": "https://healthvietnam.com/",
+    "pricingUrl": "https://github.com/healthvietnam/healthvietnam.com",
+    "freeNote": "100% free educational reference; zero-auth Remote MCP (12 read-only tools) and client-side calculators (CC-BY-4.0).",
+    "verifiedOn": null,
+    "featured": false,
+    "tasks": [
+      "research",
+      "study",
+      "clinical-calculators",
+      "mcp"
+    ]
   }
 ]
